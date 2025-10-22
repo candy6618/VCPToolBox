@@ -4,10 +4,12 @@
 
 ---
 
-[English](README_en.md) | [日本語](README_ja.md) | [Русский](README_ru.md) 
+[English](README_en.md) | [日本語](README_ja.md) | [Русский](README_ru.md)
+
+- [快速理解项目核心架构](docs/project-core-overview-cn.md)
 
 询问DeepWiki快速了解项目
-[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/lioensky/VCPToolBox)
+
 
 ---
 
